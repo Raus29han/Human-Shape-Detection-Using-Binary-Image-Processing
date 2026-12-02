@@ -1,0 +1,2 @@
+[console_scripts]
+human-shape-dip = dip.cli:main

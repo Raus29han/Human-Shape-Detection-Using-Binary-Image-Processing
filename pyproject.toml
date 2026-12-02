@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-shape-detection-dip"
+version = "1.0.0"
+description = "Classical binary image processing for human silhouette detection"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "opencv-python>=4.8",
+  "scipy>=1.9",
+  "scikit-image>=0.20",
+  "matplotlib>=3.7"
+]
+
+[project.optional-dependencies]
+gui = ["streamlit>=1.28", "pandas>=2.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+human-shape-dip = "dip.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dip*"]
